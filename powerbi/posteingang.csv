@@ -1,0 +1,134 @@
+﻿"mail_id","absender","betreff","text","kategorie","kunde","produkt","menge","dringlichkeit","unsicher","begruendung","status"
+"1","werkstatt@quellmoor-modellbau.example","Werkbänke 2 m breit","Guten Tag,
+
+wir überlegen, unsere Werkstatt im Laufe des Jahres zu modernisieren. Was würden 4 Werkbänke mit 2 Metern Breite kosten, und gibt es die auch mit Schubladen?
+
+Mit freundlichen Grüßen
+Henrike Tolmann
+Quellmoor Modellbau GmbH","angebot","Quellmoor Modellbau GmbH","Werkbank","4","niedrig","nein","Preisfrage und Produktfrage vor dem Kauf ohne feste Bestellung, ohne Problem und ohne Frist; Produkt und Menge sind klar genannt.","ok"
+"2","lager@teehandel-birkenau.example","Risse im Kunststoff","Hallo,
+
+heute kam Ihr Paket mit 8 Lagerboxen an. Leider haben 3 davon Risse im Boden, da fällt uns der Tee durch. Bitte schicken Sie uns dafür Ersatz.
+
+Viele Grüße
+Edda Rauschling
+Teehandel Birkenau","reklamation","Teehandel Birkenau","Lagerbox","3","mittel","nein","Die Ware ist angekommen, aber 3 von 8 Lagerboxen sind defekt (Risse im Boden), daher Reklamation mit konkretem Problem und Ersatzwunsch ohne feste Frist.","ok"
+"3","versand@fadenlauf-textil.example","Wir warten seit gestern","Hallo,
+
+die 2 Hubwagen sollten gestern hier sein, es ist aber niemand gekommen. Unser alter ist kaputt, deshalb steht der komplette Versand still und die Leute sitzen herum. Wo ist die Ware?
+
+Ortwin Kassner
+Fadenlauf Textil GmbH","lieferung","Fadenlauf Textil GmbH","Hubwagen","2","hoch","nein","Die Ware ist noch nicht eingetroffen und der Versand steht wegen des defekten Hubwagens still, also liegt ein Arbeitsausfall vor.","ok"
+"4","buchhaltung@optik-sternhagen.example","Ihr Schreiben zu R-20417","Sehr geehrte Damen und Herren,
+
+Sie mahnen bei uns die Nummer R-20417 an. Den Betrag haben wir laut Kontoauszug aber schon vor zwölf Tagen überwiesen. Bitte prüfen Sie das und bestätigen Sie uns, dass die Sache erledigt ist.
+
+Freundliche Grüße
+Waltraud Imhoff
+Optik Sternhagen","rechnung","Optik Sternhagen","","","mittel","nein","Der Kunde meldet, dass die angemahnte Rechnung R-20417 bereits bezahlt wurde, und bittet um Prüfung und Bestätigung; das betrifft Zahlung und Mahnung. Ein konkretes Problem ohne feste Frist liegt vor, Produkt und Menge spielen keine Rolle.","ok"
+"5","einkauf@kerzenhof-lindqual.example","15 Klappboxen","Guten Morgen,
+
+hiermit bestellen wir verbindlich 15 Klappboxen zum Preis aus Ihrem Katalog. Wir brauchen sie in drei Wochen für unseren Marktstand.
+
+Beste Grüße
+Jorid Hallmann
+Kerzenhof Lindqual","bestellung","Kerzenhof Lindqual","Klappbox","15","mittel","nein","Verbindliche Bestellung von 15 Klappboxen mit Lieferwunsch in drei Wochen; Betreff und Text nennen dieselbe Menge, Frist liegt in mehreren Wochen.","ok"
+"6","milo.drostfeld@post.example","Ausbildung ab Sommer","Hallo,
+
+ich mache nächstes Jahr meinen Realschulabschluss und interessiere mich für eine Ausbildung zur Fachkraft für Lagerlogistik. Bilden Sie aus? Meinen Lebenslauf kann ich gern schicken.
+
+Viele Grüße
+Milo Drostfeld","sonstiges","Milo Drostfeld","","","niedrig","nein","Bewerbungsanfrage für eine Ausbildung ohne Bezug zu Produkten oder Bestellung; keine Firma genannt, daher der Name der Person.","ok"
+"7","r.pellwitz@post.example","rollcontainer","hallo habt ihr rolcontainer auf lager?? bräuchte so 6 stück, was würd das kosten. hat keine eile, will erstmal nur schaun
+
+gruß Ronja Pellwitz","angebot","Ronja Pellwitz","Rollcontainer","6","niedrig","nein","Anfrage zu Verfügbarkeit und Preis vor dem Kauf ohne Frist oder Problem; Produkt und Menge sind klar genannt.","ok"
+"8","technik@druckhaus-vossberg.example","Tisch senkt sich von allein","Guten Tag,
+
+wir haben vor zwei Monaten 1 Hubtisch von Ihnen bekommen. Seit heute sackt er unter Last plötzlich ab. Einem Kollegen wäre dabei beinahe die Hand eingeklemmt worden. Wir haben das Gerät gesperrt. Bitte sagen Sie uns, wie es jetzt weitergeht.
+
+Falk Remmert
+Druckhaus Voßberg GmbH","reklamation","Druckhaus Voßberg GmbH","Hubtisch","1","hoch","nein","Defekter Hubtisch senkt sich unter Last ab, es gab fast eine Handverletzung und das Gerät ist gesperrt; das ist ein Sicherheitsrisiko und eine klare Reklamation mit Menge 1.","ok"
+"9","office@papeterie-wolkenstein.example","Kleine Änderung","Liebes Team,
+
+wir hatten letzte Woche 10 Stapelboxen bestellt. Bitte erhöhen Sie auf insgesamt 14 Stück, in zwei Wochen ziehen wir um und dann brauchen wir sie. Außerdem hat sich unsere Rechnungsanschrift geändert: Bitte ab sofort alles an die Lerchengasse 5 in 00000 Musterstadt stellen.
+
+Herzliche Grüße
+Imke Sandvoß
+Papeterie Wolkenstein","bestellung","Papeterie Wolkenstein","Stapelbox","14","mittel","ja","Hauptanliegen ist die Erhöhung einer bestehenden Bestellung auf 14 Stück, was als Bestellung einzuordnen ist; zusätzlich wird eine Änderung der Rechnungsanschrift genannt, daher gibt es mehrere Anliegen und die Frist liegt in zwei Wochen, also mittel.","ok"
+"10","hausverwaltung@kletterhalle-gipfelruf.example","Andere Anschrift","Hallo zusammen,
+
+die 5 Spindschränke, die in zwei Wochen kommen sollen, müssen bitte in unsere neue Halle und nicht mehr an den alten Standort. Die richtige Adresse ist Am Prellbock 12, 00000 Musterstadt. Sonst bleibt alles wie besprochen.
+
+Danke!
+Arvid Nollmann
+Kletterhalle Gipfelruf","lieferung","Kletterhalle Gipfelruf","Spindschrank","5","mittel","nein","Es geht um die Änderung der Lieferadresse für eine Lieferung, die in zwei Wochen ansteht; die Ware ist noch nicht da und es gibt ein konkretes Anliegen mit späterer Frist.","ok"
+"11","info@imkerei-goldwabe-tann.example","Wackelt ganz schön","Guten Tag,
+
+der Packtisch ist da, danke. Leider ist ein Bein krumm, er wackelt und wir können ihn so nicht nutzen. Wir haben nur den 1 Tisch und hätten gern einen neuen.
+
+Was kosten bei Ihnen eigentlich 3 Drehhocker? Die könnten wir auch noch gebrauchen.
+
+Mit besten Grüßen
+Selma Untied
+Imkerei Goldwabe Tann","reklamation","Imkerei Goldwabe Tann","Packtisch","1","mittel","ja","Der gelieferte Packtisch ist defekt (Bein krumm, wackelt) und kann nicht genutzt werden, daher Reklamation. Zusätzlich wird nach dem Preis für 3 Drehhocker gefragt, also mehrere Anliegen. Ein einzelner defekter Artikel ohne Frist oder Arbeitsausfall ergibt mittlere Dringlichkeit.","ok"
+"12","beschaffung@archiv-federstrich.example","DRINGEND!!! Regalleitern","Sehr geehrte Damen und Herren,
+
+DRINGENDE Anfrage! Was kosten 2 Regalleitern mit Rollen? Einen festen Termin haben wir nicht, wir sammeln erst einmal Preise für das übernächste Quartal.
+
+Mit freundlichen Grüßen
+Gernot Wiesbrück
+Archivdienst Federstrich","angebot","Archivdienst Federstrich","Regalleiter","2","niedrig","nein","Preisanfrage für 2 Regalleitern ohne festen Termin, daher Angebot mit niedriger Dringlichkeit; der Betreff ""DRINGEND"" wird nicht als Frist gewertet.","ok"
+"13","c.ahlgrimm@post.example","Wegen neulich","Hallo,
+
+ich melde mich noch mal wegen der Sache von neulich. Ihr Kollege wusste Bescheid. Können Sie sich bitte darum kümmern?
+
+Danke
+Corvin Ahlgrimm","sonstiges","Corvin Ahlgrimm","","","niedrig","ja","Die Mail nennt kein klares Anliegen, kein Produkt und keine Menge; der Bezug auf eine frühere Sache ist nicht nachvollziehbar, daher Kategorie sonstiges und unsicher.","ok"
+"14","lager@schraubenkontor-elmhain.example","25 Regalböden","Guten Tag,
+
+wie telefonisch besprochen bestellen wir hiermit fest 52 Regalböden, verzinkt, Tiefe 40 cm. Es reicht, wenn sie in vier Wochen da sind.
+
+Mit freundlichen Grüßen
+Tilda Obermoor
+Schraubenkontor Elmhain KG","bestellung","Schraubenkontor Elmhain KG","Regalboden","","mittel","ja","Verbindliche Bestellung, aber Betreff nennt 25 und Text 52 Regalböden, die Menge ist daher widersprüchlich und wird auf null gesetzt.","ok"
+"15","finanzen@moebelwerk-tannhorst.example","Preis stimmt nicht","Sehr geehrte Damen und Herren,
+
+für die 12 Sackkarren haben Sie uns den vollen Listenpreis berechnet. Vereinbart waren 10 % Nachlass. Bitte schicken Sie uns eine korrigierte Rechnung, vorher können wir nicht zahlen.
+
+Freundliche Grüße
+Leonore Pragst
+Möbelwerk Tannhorst GmbH","rechnung","Möbelwerk Tannhorst GmbH","Sackkarre","12","mittel","nein","Die Kundin beanstandet eine falsche Rechnung wegen fehlendem Nachlass und verlangt eine Korrektur, bevor sie zahlt; es geht um Rechnung und Zahlung, ohne harte Frist.","ok"
+"16","wareneingang@farbenlager-rosskamp.example","Nur ein Teil da","Hallo,
+
+heute Vormittag kam der Spediteur. Bestellt waren 9 Fachböden, abgeladen hat er 6. Es fehlen also noch 3. Kommen die mit einer zweiten Tour oder wurden sie vergessen?
+
+Gruß
+Hannes Dillkofer
+Farbenlager Roßkamp","reklamation","Farbenlager Roßkamp","Fachboden","9","mittel","nein","Es ist nur ein Teil der bestellten Fachböden angekommen (6 von 9), das ist ein konkretes Problem mit fehlender Ware, und die Regel zur Reihenfolge ordnet es der Reklamation zu. Die Menge 9 ist die bestellte Stückzahl, die Angaben sind nicht widersprüchlich.","ok"
+"17","vertrieb@putzkolonne-funkelstein.example","Saubere Hallen für Ihr Team","Sehr geehrte Damen und Herren,
+
+staubige Regale und klebrige Böden? Wir reinigen Lagerhallen jeder Größe, auch am Wochenende. Gern erstellen wir Ihnen ein unverbindliches Angebot. Bei Vertragsabschluss ist die erste Reinigung für Sie gratis!
+
+Ihre
+Yvette Klarholz
+Putzkolonne Funkelstein GmbH","sonstiges","Putzkolonne Funkelstein GmbH","","","niedrig","nein","Werbemail einer Reinigungsfirma ohne Bezug zu einem Produkt oder einer Bestellung, daher sonstiges.","ok"
+"18","dispo@saatgut-ackerlund.example","Wo bleiben die Behälter?","Guten Tag,
+
+angekündigt waren die 30 Stapelbehälter für letzte Woche. Bisher ist nichts eingetroffen, und auf der Sendungsverfolgung tut sich auch nichts. Wir kommen im Moment noch ohne aus, wüssten aber gern den neuen Termin.
+
+Mit freundlichen Grüßen
+Birger Lohwasser
+Saatgut Ackerlund eG","lieferung","Saatgut Ackerlund eG","Stapelbehälter","30","mittel","nein","Die bestellten Stapelbehälter sind laut Ankündigung noch nicht eingetroffen, es geht um den neuen Liefertermin; ohne Frist und ohne Arbeitsausfall daher mittlere Dringlichkeit.","ok"
+"19","team@fahrradkurier-windhund.example","Bitte stoppen","Hi,
+
+wir haben bei euch grad mehrere Sachen offen. Eine davon bitte stornieren, die brauchen wir doch nich mehr. Laut eurer Mail geht das Paket morgen früh raus, also bitte vorher anhalten!
+
+Danke, Smilla Trautwald
+Fahrradkurier Windhund","bestellung","Fahrradkurier Windhund","","","hoch","ja","Stornierung einer Bestellung mit Frist bis morgen früh, da das Paket versandbereit ist; welches Produkt und welche Menge betroffen sind, ist nicht angegeben, und es werden mehrere offene Vorgänge erwähnt.","ok"
+"20","leitung@requisitenhaus-mondlicht.example","Schwerlastregale fürs neue Lager","Guten Tag,
+
+wir planen für unser neues Lager mit Ihren Schwerlastregalen. Morgen um 12 Uhr entscheidet unsere Geschäftsführung über das Budget, bis dahin brauche ich von Ihnen einen Gesamtpreis. Schaffen Sie das?
+
+Mit freundlichen Grüßen
+Ruven Eschental
+Requisitenhaus Mondlicht","angebot","Requisitenhaus Mondlicht","Schwerlastregal","","hoch","ja","Es geht um einen Gesamtpreis für Schwerlastregale vor einer Budgetentscheidung morgen um 12 Uhr, also ein Angebot mit kurzer Frist. Die Stückzahl fehlt jedoch, und ein konkretes Angebot braucht Menge und Produkt.","ok"

@@ -1,0 +1,134 @@
+mail_id,absender,betreff,text
+1,"werkstatt@quellmoor-modellbau.example","Werkbänke 2 m breit","Guten Tag,
+
+wir überlegen, unsere Werkstatt im Laufe des Jahres zu modernisieren. Was würden 4 Werkbänke mit 2 Metern Breite kosten, und gibt es die auch mit Schubladen?
+
+Mit freundlichen Grüßen
+Henrike Tolmann
+Quellmoor Modellbau GmbH"
+2,"lager@teehandel-birkenau.example","Risse im Kunststoff","Hallo,
+
+heute kam Ihr Paket mit 8 Lagerboxen an. Leider haben 3 davon Risse im Boden, da fällt uns der Tee durch. Bitte schicken Sie uns dafür Ersatz.
+
+Viele Grüße
+Edda Rauschling
+Teehandel Birkenau"
+3,"versand@fadenlauf-textil.example","Wir warten seit gestern","Hallo,
+
+die 2 Hubwagen sollten gestern hier sein, es ist aber niemand gekommen. Unser alter ist kaputt, deshalb steht der komplette Versand still und die Leute sitzen herum. Wo ist die Ware?
+
+Ortwin Kassner
+Fadenlauf Textil GmbH"
+4,"buchhaltung@optik-sternhagen.example","Ihr Schreiben zu R-20417","Sehr geehrte Damen und Herren,
+
+Sie mahnen bei uns die Nummer R-20417 an. Den Betrag haben wir laut Kontoauszug aber schon vor zwölf Tagen überwiesen. Bitte prüfen Sie das und bestätigen Sie uns, dass die Sache erledigt ist.
+
+Freundliche Grüße
+Waltraud Imhoff
+Optik Sternhagen"
+5,"einkauf@kerzenhof-lindqual.example","15 Klappboxen","Guten Morgen,
+
+hiermit bestellen wir verbindlich 15 Klappboxen zum Preis aus Ihrem Katalog. Wir brauchen sie in drei Wochen für unseren Marktstand.
+
+Beste Grüße
+Jorid Hallmann
+Kerzenhof Lindqual"
+6,"milo.drostfeld@post.example","Ausbildung ab Sommer","Hallo,
+
+ich mache nächstes Jahr meinen Realschulabschluss und interessiere mich für eine Ausbildung zur Fachkraft für Lagerlogistik. Bilden Sie aus? Meinen Lebenslauf kann ich gern schicken.
+
+Viele Grüße
+Milo Drostfeld"
+7,"r.pellwitz@post.example","rollcontainer","hallo habt ihr rolcontainer auf lager?? bräuchte so 6 stück, was würd das kosten. hat keine eile, will erstmal nur schaun
+
+gruß Ronja Pellwitz"
+8,"technik@druckhaus-vossberg.example","Tisch senkt sich von allein","Guten Tag,
+
+wir haben vor zwei Monaten 1 Hubtisch von Ihnen bekommen. Seit heute sackt er unter Last plötzlich ab. Einem Kollegen wäre dabei beinahe die Hand eingeklemmt worden. Wir haben das Gerät gesperrt. Bitte sagen Sie uns, wie es jetzt weitergeht.
+
+Falk Remmert
+Druckhaus Voßberg GmbH"
+9,"office@papeterie-wolkenstein.example","Kleine Änderung","Liebes Team,
+
+wir hatten letzte Woche 10 Stapelboxen bestellt. Bitte erhöhen Sie auf insgesamt 14 Stück, in zwei Wochen ziehen wir um und dann brauchen wir sie. Außerdem hat sich unsere Rechnungsanschrift geändert: Bitte ab sofort alles an die Lerchengasse 5 in 00000 Musterstadt stellen.
+
+Herzliche Grüße
+Imke Sandvoß
+Papeterie Wolkenstein"
+10,"hausverwaltung@kletterhalle-gipfelruf.example","Andere Anschrift","Hallo zusammen,
+
+die 5 Spindschränke, die in zwei Wochen kommen sollen, müssen bitte in unsere neue Halle und nicht mehr an den alten Standort. Die richtige Adresse ist Am Prellbock 12, 00000 Musterstadt. Sonst bleibt alles wie besprochen.
+
+Danke!
+Arvid Nollmann
+Kletterhalle Gipfelruf"
+11,"info@imkerei-goldwabe-tann.example","Wackelt ganz schön","Guten Tag,
+
+der Packtisch ist da, danke. Leider ist ein Bein krumm, er wackelt und wir können ihn so nicht nutzen. Wir haben nur den 1 Tisch und hätten gern einen neuen.
+
+Was kosten bei Ihnen eigentlich 3 Drehhocker? Die könnten wir auch noch gebrauchen.
+
+Mit besten Grüßen
+Selma Untied
+Imkerei Goldwabe Tann"
+12,"beschaffung@archiv-federstrich.example","DRINGEND!!! Regalleitern","Sehr geehrte Damen und Herren,
+
+DRINGENDE Anfrage! Was kosten 2 Regalleitern mit Rollen? Einen festen Termin haben wir nicht, wir sammeln erst einmal Preise für das übernächste Quartal.
+
+Mit freundlichen Grüßen
+Gernot Wiesbrück
+Archivdienst Federstrich"
+13,"c.ahlgrimm@post.example","Wegen neulich","Hallo,
+
+ich melde mich noch mal wegen der Sache von neulich. Ihr Kollege wusste Bescheid. Können Sie sich bitte darum kümmern?
+
+Danke
+Corvin Ahlgrimm"
+14,"lager@schraubenkontor-elmhain.example","25 Regalböden","Guten Tag,
+
+wie telefonisch besprochen bestellen wir hiermit fest 52 Regalböden, verzinkt, Tiefe 40 cm. Es reicht, wenn sie in vier Wochen da sind.
+
+Mit freundlichen Grüßen
+Tilda Obermoor
+Schraubenkontor Elmhain KG"
+15,"finanzen@moebelwerk-tannhorst.example","Preis stimmt nicht","Sehr geehrte Damen und Herren,
+
+für die 12 Sackkarren haben Sie uns den vollen Listenpreis berechnet. Vereinbart waren 10 % Nachlass. Bitte schicken Sie uns eine korrigierte Rechnung, vorher können wir nicht zahlen.
+
+Freundliche Grüße
+Leonore Pragst
+Möbelwerk Tannhorst GmbH"
+16,"wareneingang@farbenlager-rosskamp.example","Nur ein Teil da","Hallo,
+
+heute Vormittag kam der Spediteur. Bestellt waren 9 Fachböden, abgeladen hat er 6. Es fehlen also noch 3. Kommen die mit einer zweiten Tour oder wurden sie vergessen?
+
+Gruß
+Hannes Dillkofer
+Farbenlager Roßkamp"
+17,"vertrieb@putzkolonne-funkelstein.example","Saubere Hallen für Ihr Team","Sehr geehrte Damen und Herren,
+
+staubige Regale und klebrige Böden? Wir reinigen Lagerhallen jeder Größe, auch am Wochenende. Gern erstellen wir Ihnen ein unverbindliches Angebot. Bei Vertragsabschluss ist die erste Reinigung für Sie gratis!
+
+Ihre
+Yvette Klarholz
+Putzkolonne Funkelstein GmbH"
+18,"dispo@saatgut-ackerlund.example","Wo bleiben die Behälter?","Guten Tag,
+
+angekündigt waren die 30 Stapelbehälter für letzte Woche. Bisher ist nichts eingetroffen, und auf der Sendungsverfolgung tut sich auch nichts. Wir kommen im Moment noch ohne aus, wüssten aber gern den neuen Termin.
+
+Mit freundlichen Grüßen
+Birger Lohwasser
+Saatgut Ackerlund eG"
+19,"team@fahrradkurier-windhund.example","Bitte stoppen","Hi,
+
+wir haben bei euch grad mehrere Sachen offen. Eine davon bitte stornieren, die brauchen wir doch nich mehr. Laut eurer Mail geht das Paket morgen früh raus, also bitte vorher anhalten!
+
+Danke, Smilla Trautwald
+Fahrradkurier Windhund"
+20,"leitung@requisitenhaus-mondlicht.example","Schwerlastregale fürs neue Lager","Guten Tag,
+
+wir planen für unser neues Lager mit Ihren Schwerlastregalen. Morgen um 12 Uhr entscheidet unsere Geschäftsführung über das Budget, bis dahin brauche ich von Ihnen einen Gesamtpreis. Schaffen Sie das?
+
+Mit freundlichen Grüßen
+Ruven Eschental
+Requisitenhaus Mondlicht"

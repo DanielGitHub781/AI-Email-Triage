@@ -1,0 +1,3 @@
+lauf,testsatz,ergebnisse,loesungen
+Lauf 1,Entwicklung,results/run-1.csv,data/solutions.csv
+Lauf 2,Entwicklung,results/run-2.csv,data/solutions.csv

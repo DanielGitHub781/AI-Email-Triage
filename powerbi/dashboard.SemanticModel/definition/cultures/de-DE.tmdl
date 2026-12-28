@@ -1,0 +1,188 @@
+cultureInfo de-DE
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "posteingang.dringlichkeit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posteingang",
+			          "ConceptualProperty": "dringlichkeit"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Dringlichkeit": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "posteingang.kategorie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posteingang",
+			          "ConceptualProperty": "kategorie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kategorie": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "posteingang.kunde": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posteingang",
+			          "ConceptualProperty": "kunde"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kunde": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "posteingang.betreff": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posteingang",
+			          "ConceptualProperty": "betreff"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Betreff": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "posteingang.produkt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posteingang",
+			          "ConceptualProperty": "produkt"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Produkt": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "posteingang.menge": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posteingang",
+			          "ConceptualProperty": "menge"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Menge": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "posteingang.mail_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posteingang",
+			          "ConceptualProperty": "mail_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Nr.": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "posteingang.gewählte_mail": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posteingang",
+			          "ConceptualProperty": "Gewählte Mail"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "posteingang.was_ist_zu_prüfen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posteingang",
+			          "ConceptualProperty": "Was ist zu prüfen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Was ist zu prüfen?": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

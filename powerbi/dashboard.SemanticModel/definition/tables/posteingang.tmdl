@@ -1,0 +1,131 @@
+table posteingang
+	lineageTag: 947cfda5-4a0b-40ef-bac7-ed12ae72fd32
+
+	/// Counts all emails in the current selection
+	measure 'Anzahl Mails' = COUNTROWS(posteingang) + 0
+		formatString: 0
+		lineageTag: 0522cde1-5e7c-4227-87b1-3f2c24f3e713
+
+	/// Counts the emails with high urgency
+	measure Dringend = CALCULATE(COUNTROWS(posteingang), KEEPFILTERS(posteingang[dringlichkeit] = "Hoch")) + 0
+		formatString: 0
+		lineageTag: 9e5ecbf4-83d9-418e-bf60-c15d29aa2cc2
+
+	/// Counts the emails a person should check
+	measure 'Zu prüfen' = CALCULATE(COUNTROWS(posteingang), KEEPFILTERS(posteingang[Prüfen] = "Ja")) + 0
+		formatString: 0
+		lineageTag: f8b60141-5008-4d3c-91e1-f9801a985614
+
+	/// Full text of the selected email, followed by the AI note
+	measure 'Gewählte Mail' = IF(HASONEVALUE(posteingang[mail_id]), SELECTEDVALUE(posteingang[text]) & UNICHAR(10) & UNICHAR(10) & "Hinweis der KI: " & SELECTEDVALUE(posteingang[begruendung]), "Klicken Sie links auf eine Mail, um sie hier zu lesen.")
+		lineageTag: 7e3be467-27fa-471a-86d3-ccadc1804784
+
+	/// Heading above the email text
+	measure 'Titel Mail' = IF(HASONEVALUE(posteingang[mail_id]), SELECTEDVALUE(posteingang[betreff]), "Mail lesen")
+		lineageTag: a43f5f41-0a16-43a9-818a-8527f4a22c0f
+
+	/// Sender of the selected email
+	measure 'Absender Mail' = IF(HASONEVALUE(posteingang[mail_id]), "Von: " & SELECTEDVALUE(posteingang[absender]), " ")
+		lineageTag: 5d334ed0-b58c-47ad-8463-31744ed02e51
+
+	/// Highlights high urgency in the lists
+	measure 'Farbe Dringlichkeit' = IF(SELECTEDVALUE(posteingang[dringlichkeit]) = "Hoch", "#fbdcdc", "#ffffff")
+		lineageTag: 44456e65-8cfc-474a-83d9-287b63834a8b
+
+	/// Yes if the AI was uncertain or gave no valid response
+	column Prüfen = IF(posteingang[unsicher] = "ja" || posteingang[status] <> "ok", "Ja", "Nein")
+		dataType: string
+		lineageTag: 85d45de8-a070-4c3b-890b-a1de1c6f7cc1
+		summarizeBy: none
+
+	/// Short reason, derived from the empty fields and the category
+	column 'Was ist zu prüfen' = SWITCH(TRUE(), posteingang[Prüfen] = "Nein", "", posteingang[status] <> "ok", "Mail wurde nicht erkannt", posteingang[kategorie] = "Sonstiges", "Anliegen unklar", posteingang[produkt] = "" && ISBLANK(posteingang[menge]), "Produkt und Menge fehlen", ISBLANK(posteingang[menge]), "Menge fehlt oder ist unklar", posteingang[produkt] = "", "Produkt fehlt", "Mehrere Anliegen")
+		dataType: string
+		lineageTag: 6de9236b-3f06-4fb4-bfb7-867ed52f40ab
+		summarizeBy: none
+
+	column mail_id
+		dataType: int64
+		formatString: 0
+		lineageTag: e52a7dae-c742-4224-ba9c-e0fc8861c40a
+		summarizeBy: none
+		sourceColumn: mail_id
+
+	column absender
+		dataType: string
+		lineageTag: 0c39e0bd-ef14-4cfd-a659-502a98f8a0bc
+		summarizeBy: none
+		sourceColumn: absender
+
+	column betreff
+		dataType: string
+		lineageTag: 8ff4a46c-e36d-467c-965b-cc07fadbde0f
+		summarizeBy: none
+		sourceColumn: betreff
+
+	column text
+		dataType: string
+		lineageTag: 5c3e9862-8504-49bd-ae0a-78573b02e291
+		summarizeBy: none
+		sourceColumn: text
+
+	column kategorie
+		dataType: string
+		lineageTag: d2484abd-4542-4df3-abbc-92f8b9f40d4a
+		summarizeBy: none
+		sourceColumn: kategorie
+
+	column kunde
+		dataType: string
+		lineageTag: 6be77652-0e19-4203-aa96-a5a6b82a2afb
+		summarizeBy: none
+		sourceColumn: kunde
+
+	column produkt
+		dataType: string
+		lineageTag: 0c72af08-58db-4e93-9b23-546e05f718fe
+		summarizeBy: none
+		sourceColumn: produkt
+
+	column menge
+		dataType: int64
+		formatString: 0
+		lineageTag: 51d662b1-759e-4b9b-b1a3-6955e6279fb1
+		summarizeBy: none
+		sourceColumn: menge
+
+	column dringlichkeit
+		dataType: string
+		lineageTag: 70373055-0e1e-4284-b9f2-85f95a88ecfe
+		summarizeBy: none
+		sourceColumn: dringlichkeit
+
+	column unsicher
+		dataType: string
+		lineageTag: b4a43b45-bf73-4cbf-8602-5646621f13e2
+		summarizeBy: none
+		sourceColumn: unsicher
+
+	column begruendung
+		dataType: string
+		lineageTag: df593da3-c27f-45fc-81cc-5dac761f3ffc
+		summarizeBy: none
+		sourceColumn: begruendung
+
+	column status
+		dataType: string
+		lineageTag: 11f94b60-dcae-453a-89d4-a220bb112f60
+		summarizeBy: none
+		sourceColumn: status
+
+	partition posteingang = m
+		mode: import
+		source =
+				let
+				    Quelle = Csv.Document(File.Contents(Ordner & "posteingang.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Kopf = Table.PromoteHeaders(Quelle, [PromoteAllScalars = true]),
+				    Typen = Table.TransformColumnTypes(Kopf, {{"mail_id", Int64.Type}, {"absender", type text}, {"betreff", type text}, {"text", type text}, {"kategorie", type text}, {"kunde", type text}, {"produkt", type text}, {"menge", Int64.Type}, {"dringlichkeit", type text}, {"unsicher", type text}, {"begruendung", type text}, {"status", type text}}),
+				    Schreibweise = Table.TransformColumns(Typen, {{"kategorie", Text.Proper, type text}, {"dringlichkeit", Text.Proper, type text}})
+				in
+				    Schreibweise
+

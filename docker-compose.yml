@@ -1,0 +1,21 @@
+name: ai-email-triage
+
+services:
+  n8n:
+    # Pinned version so the project keeps running the same way
+    image: docker.n8n.io/n8nio/n8n:3.7.6
+    ports:
+      # 127.0.0.1 = reachable only from this computer, not from the network
+      - "127.0.0.1:5678:5678"
+    environment:
+      - TZ=Europe/Berlin
+      - GENERIC_TIMEZONE=Europe/Berlin
+      - N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true
+    volumes:
+      # Account, workflows, tables and credentials survive a restart
+      - n8n_data:/home/node/.n8n
+      # The only folder n8n may write files to: the CSV is saved here
+      - ./results:/home/node/.n8n-files
+
+volumes:
+  n8n_data:

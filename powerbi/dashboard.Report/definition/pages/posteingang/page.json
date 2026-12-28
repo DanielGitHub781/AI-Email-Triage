@@ -1,0 +1,86 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "posteingang",
+  "displayName": "Posteingang",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#f9f9f9'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "alle-mails",
+      "target": "zahl-gesamt",
+      "type": "NoFilter"
+    },
+    {
+      "source": "alle-mails",
+      "target": "zahl-dringend",
+      "type": "NoFilter"
+    },
+    {
+      "source": "alle-mails",
+      "target": "zahl-pruefen",
+      "type": "NoFilter"
+    },
+    {
+      "source": "alle-mails",
+      "target": "kategorien",
+      "type": "NoFilter"
+    },
+    {
+      "source": "alle-mails",
+      "target": "pruefliste",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pruefliste",
+      "target": "zahl-gesamt",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pruefliste",
+      "target": "zahl-dringend",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pruefliste",
+      "target": "zahl-pruefen",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pruefliste",
+      "target": "kategorien",
+      "type": "NoFilter"
+    },
+    {
+      "source": "pruefliste",
+      "target": "alle-mails",
+      "type": "NoFilter"
+    }
+  ]
+}

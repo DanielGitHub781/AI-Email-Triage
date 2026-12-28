@@ -1,0 +1,6 @@
+/// Folder with the CSV files. Change this to your own path.
+expression Ordner = "C:\path\to\project\powerbi\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 4c8b7538-12bd-47c6-b663-fb80d0abca79
+
+	annotation PBI_ResultType = Text
+

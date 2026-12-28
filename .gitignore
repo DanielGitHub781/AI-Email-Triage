@@ -1,0 +1,20 @@
+# Secrets: must never be committed
+.env
+.env.*
+*.key
+*.pem
+
+# Local n8n data and credential exports
+.n8n/
+n8n_data/
+*credentials*.json
+
+# Windows, VS Code, Office
+Thumbs.db
+desktop.ini
+.vscode/
+~$*
+
+# Power BI: local caches
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
