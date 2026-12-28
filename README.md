@@ -59,14 +59,6 @@ Measured on 20 emails. The solutions were fixed before the evaluation, not chang
 
 Between the runs, the prompt was revised once, based on the errors in run 1. Run 2 therefore only shows how the revised prompt handles emails it was tuned on. Its accuracy on new emails has not been measured.
 
-## Typical errors
-
-- **Contradiction noticed but not flagged (email 14, run 1):** The subject says 25 shelves, the text says 52. The AI used 52 and did not mark the email as uncertain. In practice, that could mean a wrong order quantity.
-- **Wrong category (email 19, run 1):** A customer wanted to cancel before dispatch. The AI classified this as a delivery instead of an order, but did mark it as uncertain.
-- **New error after the revision (email 16, run 2):** 3 of 9 shelves are missing. The AI gave the quantity as 9 instead of 3. In run 1, this field was correct.
-
-The AI does not reliably notice its own mistakes. In run 1, 7 emails contained wrong details, and only 2 of them were marked as uncertain. In run 2, the one email with a wrong detail was not marked.
-
 ## Run it yourself
 
 You need Docker Desktop and your own Anthropic API key with credit. The evaluation and the dashboard also need Windows, and the dashboard needs Power BI Desktop.
@@ -88,22 +80,3 @@ Then open `powerbi/dashboard.pbip`, choose "Transform data", set the parameter `
 
 The setting in `docker-compose.yml` makes n8n reachable only from your own computer.
 
-## Limitations
-
-- 20 fictional emails are too few to predict everyday performance. Real emails can be longer and messier, and can have attachments.
-- There is no mailbox connection. The workflow is started by hand.
-- Every email is sent to the Anthropic API. Data protection would have to be clarified before using real customer data.
-- The dashboard does not refresh by itself.
-- Whether an email counts as "uncertain" is partly a judgement call, for example with email 16.
-
-## Next steps
-
-1. Test the unchanged prompt on new emails to get a fair accuracy figure.
-2. Define quantities for partial deliveries more clearly.
-3. Generate draft replies for a person to check and approve.
-
-## What the AI did
-
-- **Claude Code** created the workflow, scripts, dashboard and this README to my specifications, ran the tests and analysed the errors.
-- **A separate AI chat** drafted the test emails and the solutions.
-- **I** defined the task, requirements and limits, approved the classification rules and the solutions, and decided that the dashboard should serve office staff rather than developers.
